@@ -21,9 +21,8 @@ Diseñar una ruta diferenciada de intermediación y acompañamiento financiero q
 5. Evaluación de viabilidad y resultados.
 
 ## Archivos del proyecto
-1. Ficha del proyecto
-2. Matriz resumen
-3.
+1. [Ficha del proyecto] (01_Formulacion/08_UCC002_Pro_261002_Ficha_inicial_v04 (3).pdf)
+
 
 ## Rutas de intervención
 - **Ruta 1:** Intermediación con entidades financieras.
