@@ -20,6 +20,11 @@ Diseñar una ruta diferenciada de intermediación y acompañamiento financiero q
 4. Acompañamiento y seguimiento financiero.
 5. Evaluación de viabilidad y resultados.
 
+## Archivos del proyecto
+1. Ficha del proyecto
+2. Matriz resumen
+3.
+
 ## Rutas de intervención
 - **Ruta 1:** Intermediación con entidades financieras.
 - **Ruta 2:** Fortalecimiento de capacidades financieras.
